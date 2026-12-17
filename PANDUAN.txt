@@ -1,0 +1,21 @@
+SEE’DUL — WEBSITE PROTOTYPE PETANI & INVESTOR
+=============================================
+1. Extract ZIP (klik kanan > Extract All). Buka folder SEEDUL_Website di VS Code.
+2. Buka index.html dengan klik dua kali di File Explorer, atau pasang ekstensi Live Server
+   di VS Code, klik kanan index.html > Open with Live Server.
+3. Klik Mulai > pilih Petani / Investor > Masuk (nama demo sudah terisi).
+4. Uji Petani: Financing > Mulai Pengajuan > isi data contoh > pilih akad > persetujuan
+   > Status Pengajuan. Tombol simulasi memajukan status. FarmTrack dapat menambahkan laporan.
+5. Uji Investor: Financing > Detail > Detail Akad > Nominal > Ringkasan > Metode Pembayaran
+   > Cek Status Pembayaran > Riwayat. FarmTrack tersedia untuk proyek yang didanai.
+6. Profil > Ganti Peran untuk melihat alur lainnya. Reset Data Demo menghapus data browser.
+7. Jika ingin online, unggah index.html, style.css, script.js, assets/ dan panduan ini
+   ke root repository GitHub. Aktifkan GitHub Pages di Settings > Pages, pilih branch main
+   dan folder /(root), lalu buka tautan yang diterbitkan.
+
+Semua data, transaksi, persetujuan dan status bersifat simulasi di browser.
+Tidak ada login sungguhan, backend, database terpusat, gateway pembayaran, atau
+pengiriman dokumen. Jangan masukkan informasi pribadi. MarketLink, Admin, dan
+Mitra Verifikator tidak termasuk. Foto merupakan aset fotorealistik ilustratif.
+Desain mengikuti frame sebelumnya dan informasi Figma yang dapat diakses;
+beberapa layar disesuaikan untuk fungsi demo web.
